@@ -244,7 +244,7 @@ wp openwa test-pdf-send <order_id> --send
 If this plugin helps you, please star both repos:
 
 - OpenWA: [https://github.com/rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA)
-- This plugin: [https://github.com/rmyndharis/OpenWA-WhatsApp-Gateway](https://github.com/rmyndharis/OpenWA-WhatsApp-Gateway)
+- This plugin: [https://github.com/itsmeshafat/OpenWA-WhatsApp-Gateway](https://github.com/itsmeshafat/OpenWA-WhatsApp-Gateway)
 
 ---
 
